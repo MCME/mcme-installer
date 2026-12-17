@@ -50,7 +50,7 @@ public class NewInstaller extends JFrame {
     private boolean finishedSuccessfulInstall;
     // Supported Minecraft versions, the first one is selected by default.
     // Each needs a matching MCME-Mods-<version>.zip in the "Mods" release.
-    private static final String[] GAME_VERSIONS = {"26.2", "26.3"};
+    private static final String[] GAME_VERSIONS = {"26.2", "26.3", "26.4.1"};
     private String selectedVersion = GAME_VERSIONS[0];
     private final InstallerMeta INSTALLER_META;
     private Path customInstallDir;
