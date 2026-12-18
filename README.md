@@ -1,8 +1,8 @@
 # MCME-Installer
-Installer for the MCME Modpack (Minecraft 26.2 and 26.3, Fabric).
+Installer for the MCME Modpack (Minecraft 26.2, 26.3 and 26.4.1, Fabric).
 
 ## Installing
-Download the installer `.jar` from the [releases page](https://github.com/MCME/mcme-installer/releases) and run it (Java required, works on Windows, macOS and Linux). Pick the Minecraft version in the dropdown. It creates a Fabric profile "MCME for <version>" in the Minecraft launcher and downloads the mods. Each version gets its own profile and mods folder, so 26.2 and 26.3 can be installed side by side.
+Download the installer `.jar` from the [releases page](https://github.com/MCME/mcme-installer/releases) and run it (Java required, works on Windows, macOS and Linux). Pick the Minecraft version in the dropdown. It creates a Fabric profile "MCME for <version>" in the Minecraft launcher and downloads the mods. Each version gets its own profile and mods folder, so 26.2, 26.3 and 26.4.1 can be installed side by side.
 
 ## How it works
 The installer is a customised fork of the [Iris Installer](https://github.com/IrisShaders/Iris-Installer). Its source is on the [`new-installer`](../../tree/new-installer) branch.
