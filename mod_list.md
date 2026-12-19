@@ -11,6 +11,6 @@ The jars in [`Files/<version>/`](Files) are exactly the ones packed into `MCME-M
 | Logical Zoom | 0.0.36 | 0.0.37 | 0.0.37 ¹ | https://modrinth.com/mod/logical-zoom |
 | Sodium | 0.9.2+mc26.2 | 0.9.2+mc26.3 | 0.9.4+mc26.4 | https://modrinth.com/mod/sodium |
 | Special Model Loader | mc26.2-1.4.0-26.2 | mc26.3-1.4.0-26.3 | mc26.3-1.4.0-26.3 ¹ | https://modrinth.com/mod/special-model-loader |
-| MCME-Marker | 1.1.0 | 1.1.0 | 1.1.2 | https://github.com/MCME/MCME-Modpack-Marker |
+| MCME-Marker | 1.1.1 | 1.1.1 | 1.1.3 | https://github.com/MCME/MCME-Modpack-Marker |
 
 ¹ No 26.4 build yet: the 26.3 jar, which declares Minecraft >=26.3. Replace it when one comes out.
